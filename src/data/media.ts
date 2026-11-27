@@ -118,14 +118,14 @@ export const HISTORICAL_PHOTOS: HistoricalPhoto[] = [
 export const DOCUMENTARY_VIDEOS: DocumentaryVideo[] = [
   {
     id: 'vid-1',
-    title: 'Hơn 40 năm chiến tranh biên giới Tây Nam: Hành trình chạm tay vào ký ức',
-    youtubeId: 'xXYlLrjphmY',
-    youtubeUrl: 'https://www.youtube.com/watch?v=xXYlLrjphmY',
-    channel: 'VTC1 – Tin tức',
+    title: 'Phim tài liệu: Biên giới Tây Nam – Mãi xanh màu áo lính',
+    youtubeId: 'GGfKkrspi08',
+    youtubeUrl: 'https://www.youtube.com/watch?v=GGfKkrspi08',
+    channel: 'VTC16',
     topic: 'tay-nam',
     durationHint: 'Phim tài liệu truyền hình',
     summary:
-      'Phóng sự tài liệu ghi lại hành trình trở lại chiến trường xưa của các cựu chiến binh từng chiến đấu bảo vệ biên giới Tây Nam và làm nghĩa vụ quốc tế giúp nhân dân Campuchia thoát khỏi thảm họa diệt chủng.',
+      'Phim tài liệu khắc họa ký ức chiến đấu và sự hy sinh thầm lặng của quân và dân ta trong cuộc chiến đấu bảo vệ biên giới Tây Nam và làm nghĩa vụ quốc tế giúp nhân dân Campuchia thoát khỏi thảm họa diệt chủng.',
     questions: [
       {
         question: 'Vì sao cuộc chiến đấu ở biên giới Tây Nam được gọi là cuộc chiến tranh tự vệ bắt buộc của Việt Nam?',

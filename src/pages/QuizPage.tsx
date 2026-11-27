@@ -13,28 +13,39 @@ import {
 } from 'lucide-react';
 
 export const QuizPage: React.FC = () => {
+  const [mode, setMode] = useState<'all' | 'mcq' | 'tf'>('all');
   const [questions, setQuestions] = useState<QuizQuestion[]>(QUIZ_QUESTIONS);
   const [currentIdx, setCurrentIdx] = useState(0);
   const [answers, setAnswers] = useState<Record<string, number>>({});
   const [submitted, setSubmitted] = useState(false);
 
+  const mcqCount = QUIZ_QUESTIONS.filter((q) => q.type === 'mcq').length;
+  const tfCount = QUIZ_QUESTIONS.filter((q) => q.type === 'tf').length;
+
   const curQ = questions[currentIdx];
-  const answeredCount = Object.keys(answers).length;
+  const answeredCount = questions.filter((q) => answers[q.id] !== undefined).length;
   const progressPct = Math.round((answeredCount / questions.length) * 100);
 
   const correctCount = questions.filter((q) => answers[q.id] === q.correctIndex).length;
   const score10 = ((correctCount / questions.length) * 10).toFixed(1);
   const scorePct = Math.round((correctCount / questions.length) * 100);
 
-  const handleReset = (shuffle: boolean) => {
-    const nextList = shuffle
-      ? [...QUIZ_QUESTIONS].sort(() => Math.random() - 0.5)
-      : QUIZ_QUESTIONS;
+  const applyFilterAndReset = (nextMode: 'all' | 'mcq' | 'tf', shuffle: boolean) => {
+    const base =
+      nextMode === 'all'
+        ? QUIZ_QUESTIONS
+        : QUIZ_QUESTIONS.filter((q) => q.type === nextMode);
+    const nextList = shuffle ? [...base].sort(() => Math.random() - 0.5) : base;
+    setMode(nextMode);
     setQuestions(nextList);
     setAnswers({});
     setCurrentIdx(0);
     setSubmitted(false);
     window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const handleReset = (shuffle: boolean) => {
+    applyFilterAndReset(mode, shuffle);
   };
 
   const getFeedbackMessage = (pct: number) => {
@@ -58,8 +69,27 @@ export const QuizPage: React.FC = () => {
             Tự đánh giá năng lực Lịch sử 12
           </h1>
           <p className="text-sm text-stone-600 mt-1">
-            Gồm 12 câu trắc nghiệm nhiều lựa chọn và 8 câu trắc nghiệm Đúng/Sai bao quát toàn bộ Chủ đề 4.
+            Gồm {mcqCount} câu trắc nghiệm nhiều lựa chọn và {tfCount} câu trắc nghiệm Đúng/Sai bao quát toàn bộ Chủ đề 4.
           </p>
+          <div className="flex flex-wrap gap-2 mt-3">
+            {[
+              { id: 'all' as const, label: `Tất cả (${QUIZ_QUESTIONS.length})` },
+              { id: 'mcq' as const, label: `Nhiều lựa chọn (${mcqCount})` },
+              { id: 'tf' as const, label: `Đúng / Sai (${tfCount})` }
+            ].map((item) => (
+              <button
+                key={item.id}
+                onClick={() => applyFilterAndReset(item.id, false)}
+                className={`px-3 py-1.5 rounded-xl text-xs font-semibold transition-colors cursor-pointer ${
+                  mode === item.id
+                    ? 'bg-[#991B1B] text-white'
+                    : 'bg-white text-stone-700 border border-[#E5DEC9] hover:border-[#B48A3E]'
+                }`}
+              >
+                {item.label}
+              </button>
+            ))}
+          </div>
         </div>
 
         <div className="flex flex-wrap gap-2">

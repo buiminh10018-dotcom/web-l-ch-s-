@@ -278,5 +278,101 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
     correctIndex: 0,
     explanation:
       'ĐÚNG. Bảo vệ Tổ quốc trong tình hình mới đòi hỏi sức mạnh tổng hợp về kinh tế, tri thức, khoa học công nghệ và bản lĩnh chính trị – văn hóa của thế hệ trẻ.'
+  },
+  {
+    id: 'q-21',
+    type: 'tf',
+    topic: 'tay-nam',
+    level: 'Nhận biết',
+    question:
+      'Nhận định sau Đúng hay Sai: "Ngày 07/01/1979, với sự phối hợp giúp đỡ của Quân tình nguyện Việt Nam, lực lượng cách mạng Campuchia đã giải phóng Thủ đô Phnôm Pênh, đánh đổ chế độ diệt chủng Pol Pot."',
+    options: ['Đúng', 'Sai'],
+    correctIndex: 0,
+    explanation:
+      'ĐÚNG. Chiến thắng ngày 07/01/1979 đã giải phóng Thủ đô Phnôm Pênh, cứu nhân dân Campuchia thoát khỏi thảm họa diệt chủng.'
+  },
+  {
+    id: 'q-22',
+    type: 'tf',
+    topic: 'tay-nam',
+    level: 'Thông hiểu',
+    question:
+      'Nhận định sau Đúng hay Sai: "Vụ thảm sát tại Ba Chúc (An Giang) tháng 4/1978 là bằng chứng về tội ác xâm phạm biên giới và sát hại thường dân Việt Nam của tập đoàn Khmer Đỏ."',
+    options: ['Đúng', 'Sai'],
+    correctIndex: 0,
+    explanation:
+      'ĐÚNG. Tháng 4/1978, quân Pol Pot tràn sang Ba Chúc (Tri Tôn, An Giang) sát hại hơn 3.100 người dân vô tội, gây phẫn nộ sâu sắc trong dư luận.'
+  },
+  {
+    id: 'q-23',
+    type: 'tf',
+    topic: 'phia-bac',
+    level: 'Nhận biết',
+    question:
+      'Nhận định sau Đúng hay Sai: "Sắc lệnh số 29-LCT công bố Lệnh Tổng động viên trong cả nước ngày 05/03/1979 được ban hành căn cứ theo Hiến pháp năm 1959 và quyết định của Ủy ban Thường vụ Quốc hội."',
+    options: ['Đúng', 'Sai'],
+    correctIndex: 0,
+    explanation:
+      'ĐÚNG. Sắc lệnh số 29-LCT do Chủ tịch nước Tôn Đức Thắng ký ngày 05/03/1979 nêu rõ hai căn cứ pháp lý này.'
+  },
+  {
+    id: 'q-24',
+    type: 'tf',
+    topic: 'phia-bac',
+    level: 'Thông hiểu',
+    question:
+      'Nhận định sau Đúng hay Sai: "Sau khi quân đối phương rút quân vào ngày 18/03/1979, toàn tuyến biên giới phía Bắc hoàn toàn yên bình ngay lập tức và không còn bất kỳ cuộc chiến đấu nào."',
+    options: ['Đúng', 'Sai'],
+    correctIndex: 1,
+    explanation:
+      'SAI. Sau tháng 3/1979, xung đột cục bộ và pháo kích vẫn tiếp diễn nhiều năm, ác liệt nhất là tại mặt trận Vị Xuyên (Hà Giang) giai đoạn 1984–1989.'
+  },
+  {
+    id: 'q-25',
+    type: 'tf',
+    topic: 'bien-dao',
+    level: 'Nhận biết',
+    question:
+      'Nhận định sau Đúng hay Sai: "Thiếu úy Trần Văn Phương là người đã giương cao lá cờ Tổ quốc trên đảo Gạc Ma ngày 14/03/1988 với lời hô vang: Không được lùi bước!"',
+    options: ['Đúng', 'Sai'],
+    correctIndex: 0,
+    explanation:
+      'ĐÚNG. Anh hùng liệt sĩ Trần Văn Phương (Phó Chỉ huy trưởng đảo Gạc Ma) cùng 63 đồng đội đã anh dũng hy sinh ngày 14/03/1988 để bảo vệ cờ Tổ quốc.'
+  },
+  {
+    id: 'q-26',
+    type: 'tf',
+    topic: 'bien-dao',
+    level: 'Thông hiểu',
+    question:
+      'Nhận định sau Đúng hay Sai: "Quần đảo Hoàng Sa và quần đảo Trường Sa hiện nay đều là đơn vị hành chính cấp huyện trực thuộc thành phố Đà Nẵng."',
+    options: ['Đúng', 'Sai'],
+    correctIndex: 1,
+    explanation:
+      'SAI. Huyện đảo Hoàng Sa trực thuộc thành phố Đà Nẵng, còn huyện đảo Trường Sa trực thuộc tỉnh Khánh Hòa.'
+  },
+  {
+    id: 'q-27',
+    type: 'tf',
+    topic: 'y-nghia',
+    level: 'Thông hiểu',
+    question:
+      'Nhận định sau Đúng hay Sai: "Thắng lợi của công cuộc bảo vệ Tổ quốc sau tháng 4/1975 đã góp phần giữ vững môi trường hòa bình, ổn định để Việt Nam thực hiện công cuộc Đổi mới từ năm 1986."',
+    options: ['Đúng', 'Sai'],
+    correctIndex: 0,
+    explanation:
+      'ĐÚNG. Giữ vững độc lập, chủ quyền và toàn vẹn lãnh thổ là điều kiện tiên quyết để đất nước tiến hành Đổi mới (1986) và hội nhập quốc tế.'
+  },
+  {
+    id: 'q-28',
+    type: 'tf',
+    topic: 'y-nghia',
+    level: 'Vận dụng',
+    question:
+      'Nhận định sau Đúng hay Sai: "Bài học bảo vệ Tổ quốc từ sớm, từ xa có nghĩa là chỉ tập trung mua sắm vũ khí mà không cần chú trọng đối ngoại hòa bình và phát triển kinh tế."',
+    options: ['Đúng', 'Sai'],
+    correctIndex: 1,
+    explanation:
+      'SAI. Bảo vệ Tổ quốc từ sớm, từ xa là kết hợp chặt chẽ giữa phát triển kinh tế – xã hội, củng cố quốc phòng toàn dân và chủ động đối ngoại hòa bình, thượng tôn luật pháp quốc tế.'
   }
 ];

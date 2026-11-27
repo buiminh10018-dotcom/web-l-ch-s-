@@ -11,6 +11,17 @@ export const MapPage: React.FC = () => {
   const filtered =
     filter === 'all' ? MAP_LOCATIONS : MAP_LOCATIONS.filter((l) => l.topic === filter);
 
+  const handleFilterChange = (nextFilter: 'all' | MapLocation['topic']) => {
+    setFilter(nextFilter);
+    const nextList =
+      nextFilter === 'all'
+        ? MAP_LOCATIONS
+        : MAP_LOCATIONS.filter((l) => l.topic === nextFilter);
+    if (nextList.length > 0 && !nextList.some((l) => l.id === selectedLoc.id)) {
+      setSelectedLoc(nextList[0]);
+    }
+  };
+
   const topicLabel = (topic: MapLocation['topic']) => {
     switch (topic) {
       case 'tay-nam':
@@ -46,7 +57,7 @@ export const MapPage: React.FC = () => {
           ].map((f) => (
             <button
               key={f.id}
-              onClick={() => setFilter(f.id as typeof filter)}
+              onClick={() => handleFilterChange(f.id as typeof filter)}
               className={`px-3.5 py-2 rounded-xl text-xs font-semibold transition-colors cursor-pointer ${
                 filter === f.id
                   ? 'bg-[#14213D] text-[#FBBF24]'

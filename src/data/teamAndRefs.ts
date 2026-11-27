@@ -33,7 +33,7 @@ export const DEFAULT_TEAM_MEMBERS: TeamMember[] = [
     id: 5,
     name: '[Họ và tên thành viên 5]',
     role: 'Thiết kế trải nghiệm và câu hỏi ôn tập',
-    deliverables: '5 hoạt động tương tác & Ngân hàng 20 câu hỏi (12 MCQ + 8 Đúng/Sai)',
+    deliverables: '5 hoạt động tương tác & Ngân hàng 28 câu hỏi (12 MCQ + 16 Đúng/Sai)',
     progress: 100
   },
   {
@@ -107,9 +107,9 @@ export const REFERENCES_LIST: ReferenceItem[] = [
   },
   {
     category: 'Video',
-    title: 'VTC1 – Hơn 40 năm chiến tranh biên giới Tây Nam: Hành trình chạm tay vào ký ức',
-    detail: 'Phim tài liệu phát sóng trên kênh VTC1 – Tin tức.',
-    url: 'https://www.youtube.com/watch?v=xXYlLrjphmY'
+    title: 'VTC16 – Phim tài liệu: Biên giới Tây Nam – Mãi xanh màu áo lính',
+    detail: 'Phim tài liệu phát sóng trên kênh VTC16.',
+    url: 'https://www.youtube.com/watch?v=GGfKkrspi08'
   },
   {
     category: 'Video',

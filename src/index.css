@@ -61,16 +61,30 @@
   animation: fadeUp 0.45s ease-out both;
 }
 
+/* Protect Leaflet tiles from Tailwind v4 preflight img max-width */
+.leaflet-container img {
+  max-width: none !important;
+  max-height: none !important;
+}
+
 /* Leaflet Vietnamese sovereignty label styling */
-.sovereignty-label {
-  background: rgba(20, 33, 61, 0.92) !important;
-  color: #FDE68A !important;
-  border: 1px solid #D4AF37 !important;
-  border-radius: 6px !important;
-  padding: 3px 8px !important;
-  font-family: var(--font-sans) !important;
-  font-weight: 700 !important;
-  font-size: 11px !important;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35) !important;
-  white-space: nowrap !important;
+.sovereignty-div-icon {
+  background: transparent !important;
+  border: none !important;
+}
+
+.sovereignty-badge {
+  display: inline-block;
+  background: rgba(20, 33, 61, 0.94);
+  color: #FDE68A;
+  border: 1px solid #D4AF37;
+  border-radius: 6px;
+  padding: 3px 8px;
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: 11px;
+  line-height: 1.3;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+  white-space: nowrap;
+  transform: translate(-50%, -100%);
 }
